@@ -1,6 +1,7 @@
 // ==UserScript==
 // @name         Codeforces Dark mode + Dark nutella
 // @version      1.2.2
+// @updateURL    https://github.com/MattTheNub/codeforces-darktheme/raw/master/codeforces-darktheme-darknutella.user.js
 // @description  Improved dark mode for Codeforces
 // @author       Gaurang Tandon & fork by David
 // @match        https://codeforces.com/*
