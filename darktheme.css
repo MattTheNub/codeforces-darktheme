@@ -493,6 +493,37 @@ pre.input, pre.output, pre.answer, pre.checker, pre.diagnostics {
 	color: white !important;
 }
 
+/* interaction logs in submission test popups */
+#facebox .source-popup .test-for-popup .interactionLog {
+	color: var(--whiteTextColor) !important;
+	background-color: #333 !important;
+	border-color: #555 !important;
+}
+
+#facebox .source-popup .test-for-popup .interactionLog pre.IN {
+	color: var(--whiteTextColor) !important;
+	background-color: #2b2b2b !important;
+}
+
+#facebox .source-popup .test-for-popup .interactionLog pre.OUT {
+	color: var(--whiteTextColor) !important;
+	background-color: #333 !important;
+}
+
+#facebox .source-popup .test-for-popup .interactionLog .direction,
+#facebox .source-popup .test-for-popup .interactionLog .truncatedNote {
+	color: #a8a8a8 !important;
+}
+
+#facebox .source-popup .test-for-popup .interactionLog .line-content {
+	color: var(--whiteTextColor) !important;
+}
+
+#facebox .source-popup .test-for-popup .interactionLog pre.noNewLine,
+#facebox .source-popup .test-for-popup .interactionLog .noNewLine {
+	background-color: #7b1313 !important;
+}
+
 span.contest-state-regular,
 .countdown {
 	color: #bababa !important;
