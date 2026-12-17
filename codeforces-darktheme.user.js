@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Codeforces dark mode
-// @version      1.2.3
+// @version      1.2.4
 // @updateURL    https://github.com/MattTheNub/codeforces-darktheme/raw/master/codeforces-darktheme.user.js
 // @description  Improved dark mode for Codeforces
 // @author       Gaurang Tandon & fork by David
