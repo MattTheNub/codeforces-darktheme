@@ -26,6 +26,11 @@ body:not(.wysiwyg), /* wysiwyg is the textbox in the usertalk section, it's insi
 	background: var(--backgroundGreyColor) !important;
 	background-color: var(--backgroundGreyColor) !important;
 }
+
+body.cf-dark-holiday {
+	background-image: url('https://github.com/MattTheNub/codeforces-darktheme/raw/master/imgs/snowflakes-dark.png') !important;
+}
+
 .roundbox {
 	border: 1px solid #555 !important;
 	position: relative;

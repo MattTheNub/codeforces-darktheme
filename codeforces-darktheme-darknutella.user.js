@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         Codeforces Dark mode + Dark nutella
-// @version      1.2.2
+// @version      1.2.3
 // @updateURL    https://github.com/MattTheNub/codeforces-darktheme/raw/master/codeforces-darktheme-darknutella.user.js
 // @description  Improved dark mode for Codeforces
 // @author       Gaurang Tandon & fork by David
@@ -162,7 +162,12 @@ div.logo-plus-button {
 		applyFuncWhenElmLoaded(
 			'#header > div:nth-child(1) > a > img',
 			function (elm) {
-				if (elm.src.includes('-ny.png')) {
+				if (elm.src.includes('/ny-codeforces-logo-with-telegram-')) {
+					elm.src =
+						'https://github.com/MattTheNub/codeforces-darktheme/raw/master/imgs/logo-ny-telegram.png'
+					elm.style.setProperty('background-color', 'transparent', 'important')
+					document.body.classList.add('cf-dark-holiday')
+				} else if (elm.src.includes('-ny.png')) {
 					elm.src =
 						'https://github.com/MattTheNub/codeforces-darktheme/raw/master/imgs/logo-ny.png'
 				} else {
